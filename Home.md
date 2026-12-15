@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/wiki/ado11231/meowsh/images/meowsh.svg" width="420" alt="Sitting cat above the meowsh name">
-</p>
+<h1 align="center">meowsh</h1>
 
 ## Contents
 
