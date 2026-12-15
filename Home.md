@@ -1,5 +1,9 @@
 <h1 align="center">meowsh</h1>
 
+<p align="center">
+  a pet cat that lives in your terminal. it naps and keeps its own day while you work, and reacts when you type, when a command fails and when a process starts.
+</p>
+
 ## Contents
 
 * [Start Here](#start-here)
