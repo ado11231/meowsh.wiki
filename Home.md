@@ -1,25 +1,43 @@
-**meowsh** is a small cat that lives at the bottom of your terminal. It wanders, naps & keeps its own day while you work, & it notices you: it looks up when you type, flinches when a command fails & perks up when a coding agent starts.
+<p align="center">
+  <img src="https://raw.githubusercontent.com/wiki/ado11231/meowsh/images/meowsh.svg" width="420" alt="Sitting cat above the meowsh name">
+</p>
 
-![The cat reacting in a terminal](https://raw.githubusercontent.com/ado11231/meowsh/main/docs/media/meowsh.gif)
+## Contents
+
+* [Start Here](#start-here)
+* [Find The Right Page](#find-the-right-page)
+* [Common Questions](#common-questions)
+* [Project Links](#project-links)
 
 ## Start Here
 
-* [[Install]]: get the cat in two commands.
-* [[The Cat's Day|The-Cats-Day]]: when it eats, naps & sleeps.
-* [[Reactions]]: what it notices & how it reacts.
-* [[Terminals]]: where the cat can live.
-* [[Troubleshooting]]: no cat, a frozen cat or a cat that does not react.
-* [[Drawing The Cat|Drawing-The-Cat]]: how the frames are made, for artists & contributors.
+* Install it with `cargo install meowsh`, then run `meowsh install` and open a new terminal. See [[Install]].
+* Use kitty or the VS Code terminal, with bash or zsh, on macOS.
+* In VS Code, turn on `terminal.integrated.enableImages` first.
 
-## Quick Facts
+## Find The Right Page
 
-* Works in kitty & the VS Code terminal, with bash or zsh, on macOS.
-* Written in Rust. Install it with `cargo install meowsh`.
-* No network, no account. Meowsh only sees the first word of each command.
-* Dual licensed under MIT & Apache 2.0.
+| Page | Purpose |
+| --- | --- |
+| [[Install]] | Requirements, install, update, and remove. |
+| [[The Cat's Day\|The-Cats-Day]] | When the cat eats, naps, and sleeps. |
+| [[Reactions]] | What the cat notices and how it reacts. |
+| [[Terminals]] | Where the cat can live, and where it cannot yet. |
+| [[Troubleshooting]] | No cat, a frozen cat, or a cat that does not react. |
+| [[Drawing The Cat\|Drawing-The-Cat]] | How the frames are made, for artists and contributors. |
 
-## More
+## Common Questions
 
-* The [README](https://github.com/ado11231/meowsh#readme) & the [changelog](https://github.com/ado11231/meowsh/blob/main/CHANGELOG.md).
-* The full design is in [DESIGN.md](https://github.com/ado11231/meowsh/blob/main/docs/DESIGN.md), & what comes next is in [ROADMAP.md](https://github.com/ado11231/meowsh/blob/main/docs/ROADMAP.md).
-* Found a bug or have an idea? [Open an issue](https://github.com/ado11231/meowsh/issues/new).
+* **Why is there no cat?** The terminal may not show pictures. In VS Code, turn on `terminal.integrated.enableImages`. See [[Troubleshooting]].
+* **Why does the cat not react to commands?** The shell hooks load from the startup line. Run `meowsh install` and open a new terminal.
+* **Why did the cat stop moving?** It freezes while its window is in the background, and moves again when you come back.
+* **What does meowsh see?** Only the first word of each command and how it ended. No network, no account. See [What Meowsh Sees](Reactions#what-meowsh-sees).
+* **Does it work in Warp?** Not yet. Warp loses its input box. See [#30](https://github.com/ado11231/meowsh/issues/30).
+
+## Project Links
+
+* [README](https://github.com/ado11231/meowsh#readme): what meowsh is, with a demo.
+* [Changelog](https://github.com/ado11231/meowsh/blob/main/CHANGELOG.md): release notes.
+* [Releases](https://github.com/ado11231/meowsh/releases): every version.
+* [crates.io](https://crates.io/crates/meowsh): the published Rust package.
+* [Issues](https://github.com/ado11231/meowsh/issues): bugs, ideas, and remaining work.
